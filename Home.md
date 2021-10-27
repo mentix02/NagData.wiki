@@ -14,7 +14,7 @@ The project uses JDK 1.8 and was developed using Amazon's [Corretto](https://aws
 
 ## Index
 
-1. [LinkedList](../LinkedList)
+1. [LinkedList](wiki/LinkedList)
 2. HashMap
 3. PriorityQueue
 4. NTree

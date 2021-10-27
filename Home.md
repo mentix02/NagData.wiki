@@ -1,4 +1,4 @@
-### Welcome to the NagData wiki!
+## Welcome to the NagData wiki!
 
 NagData is an effort at implementing some commonly used data structures entirely from scratch in Java. 
 
@@ -14,7 +14,7 @@ The project uses JDK 1.8 and was developed using Amazon's [Corretto](https://aws
 
 ## Index
 
-1. LinkedList
+1. [LinkedList](../LinkedList)
 2. HashMap
 3. PriorityQueue
 4. NTree

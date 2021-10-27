@@ -1,6 +1,6 @@
 The [LinkedList](../blob/master/src/com/nagarro/NagData/LinkedList.java) class implements a generic [doubly linked list](https://en.wikipedia.org/wiki/Doubly_linked_list). 
 
-Example usage - 
+### Example
 
 ```java
 LinkedList<Integer> list = new LinkedList<>();
@@ -24,6 +24,8 @@ for (int num : list)
     System.out.print(num);
 // 01123581321
 ```
+
+### Time Complexities
 
 | Operation    | Average Case | Amortized Worst Case |
 |--------------|--------------|----------------------|

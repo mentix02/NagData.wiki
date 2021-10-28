@@ -9,7 +9,7 @@ The Vector class provides an unbounded array. By defeault, arrays in Java cannot
 
 With each `add` call to the vector, the length variable in incremented. When we reac the point where `length == capacity`, we "grow" the `data` array - 
 
-1. Create a new Object[] array twice as long as the old one ( `Object[] longerData = new Object[capacity * 2]` )
+1. Create a new `Object[]` array twice as long as the old one ( `Object[] longerData = new Object[capacity * 2]` )
 2. Copy old elements of Vector into this new longer array ( `System.arraycopy(oldData, 0, longerData, 0, capacity)` )
 3. Replace `data` with `longerData` ( `data = longerData` )
 4. Assign capacity its new value ( `capacity *= 2` )

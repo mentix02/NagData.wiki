@@ -16,6 +16,37 @@ With each `add` call to the vector, the length variable in incremented. When we 
 
 Why grow the `Object` array to twice its old size on each growth instead of some fixed constant? To try to keep the append operation's time complexity `O(1)` on average with `O(n)` only on the rare worst case.
 
+### Example
+
+```java
+Vector<Integer> v = new Vector<>();
+
+System.out.println(v.size());     // 0
+System.out.println(v.capacity()); // 1 << 4 => 16
+
+for (int i = 0; i < Vector.MIN_INITIAL_CAPACITY; i++)
+    v.add(i);
+
+System.out.println(v.size());     // 16
+System.out.println(v.capacity()); // 16
+
+// Add 17th element
+v.add(Vector.MIN_INITIAL_CAPACITY + 1);
+
+System.out.println(v.size());     // 17
+System.out.println(v.capacity()); // 32
+
+for (int num : v) {
+    System.out.printf("%d * %d = %d\n", num, num, num * num);
+}
+
+// Same loop as above, manually
+for (int i = 0; i < v.size(); i++) {
+    int num = v.get(i);
+    System.out.printf("%d * %d = %d\n", num, num, num * num);
+}
+```
+
 ### Time Complexities
 
 | Operation   | Average Time Complexity | Worst Case Complexity |

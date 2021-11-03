@@ -21,7 +21,7 @@ The iterator is implemeted to traverse breadth first but methods to print the tr
 
 */
 
-tree = new NTree<>(0);
+NTree<Integer> tree = new NTree<>(0);
 NTree<Integer> r1 = tree.addChild(1);
 tree.addChild(2);
 NTree<Integer> r3 = tree.addChild(3);
